@@ -43,7 +43,7 @@ This page lists the the user roles and requirements that we are aiming to meet. 
 | RF05 | Search for existing metadata records or DCPR records by organization.
 | RF06 | Search for existing metadata records by theme. The system shall support at least the following themes: a) SASDI theme; b) UN-GGIM fundamental data theme.
 | RF07 | Search for existing metadata records or DCPR records by arbitrary keywords.
-| RF08 | Combine several search filters in order to refine search operations. The system shall allow performing a logical addition of the search filters discussed on requirements [RF02](#rf02), [RF03](#rf03), [RF04](#rf04), [RF05](#rf05), [RF06](#rf06) and [RF07](#rf07)
+| RF08 | Combine several search filters in order to refine search operations. The system shall allow performing a logical addition of the search filters discussed on requirements RF02, RF03, RF04, RF05, RF06 and RF07
 | RF09 | Search results shall present, for each catalogue record that is part of the search result set, the following properties: a) Graphical thumbnail; b) Spatial bounding box; c) Title; d) Abstract; e) Relevant date; f) User interface control to access further metadata details about the record; g) User interface control to access underlying dataset, if available online
 | RF10 | Create saved searches. Registered users shall be able to save search parameters in order to be able to reproduce a search query at a future date.
 | RF11 | Delete owned saved searches.
