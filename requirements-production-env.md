@@ -1,4 +1,4 @@
-This page lists the requirements that we expect the production environment to meet in order to be able to deploy the EMC/DCPR system. It is being generated in scope of issue 
+This page lists the requirements that we expect the production environment to meet in order to be able to deploy the EMC/DCPR system. It is being generated in scope of [issue #46](https://github.com/kartoza/ckanext-dalrrd-emc-dcpr/issues/46) 
 
 ## Compute nodes
 
