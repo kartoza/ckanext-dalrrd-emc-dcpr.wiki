@@ -63,6 +63,12 @@ In the case of Windows Server Standard Edition LTSC release:
 In the case of Linux OS
 - k3s
 
+### Helper Application
+
+This application is installed so that the server maintainer can have easier access to the application/k8s production environment:
+- Visual Studio Code
+- Firefox Browser
+
 ## Network
 
 {Please list here the network configuration that will be required, if any}
