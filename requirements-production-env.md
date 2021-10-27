@@ -2,19 +2,71 @@ This page lists the requirements that we expect the production environment to me
 
 ## Compute nodes
 
-{Please list here the number of nodes and their minimum specs (cpu, RAM)} 
+{Please list here the number of nodes and their minimum specs (cpu, RAM)}
 
+For k8s based deployment, we recommend 3 nodes at minimum for High Availability setup.
+
+For CPU computes, total minimum required:
+- 1 for ckan-web
+- 1 for ckan-db
+- 1 for datastore-db
+- 3 for solr (anticipate HA replicas)
+- 3 for redis (anticipate HA replicas)
+- 3 reserved cpus to anticipate HA setup for the main web+database stack
+
+Since k8s runs on top of VM on top of Windows, for each nodes we need:
+- 2 cpus at minimum for host services (the windows kernel, linux vm, and k8s daemon).
+
+Total minimum CPU computes: 14 vCPU.
+
+You can distribute these CPU computes across 3 nodes or more as long as each nodes have at minimum 2 CPU.
+For example:
+
+3 nodes of: 4 vCPU + 4 vCPU + 8 vCPU (because usually physical server cores is a multiple of 2).
+
+If in the future the production env needs more replicas/sharding instance, it is easier to just add more nodes to it with 4 or 8 vCPU. The decision depends on the load to the production instance (user traffics or background spatial processing/indexing jobs).
+
+For RAM requirements, 8GB is minimum for each node. One node needs to have 16GB at minimum for dedicated solr pod/job.
 
 ## Storage nodes
 
 {Please list here the capacity of the storage nodes, if any}
 
+But preferably all nodes uses SSDs.
+Runtime images uses 40GB at minimum for each node in the main partition/volume.
+Secondary partition/volumes can be used as the application data storage, which sizes depends on the dataset used.
 
 ## Software components
 
 {List the base software that is required, including specific versions or other particularities\
 
+### OS
+
+If we are using Windows, preferably use Windows OS for cloud native application, which is semi-annual channel (SAC release) with WSL2 support. Currently available versions are 1909, 2004, and 20H2 Standard Code Edition (it will be without GUI), with the later version being the latest.
+
+If this is not possible, Windows Server Long Term Servicing Channel (LTSC) 2019 or 2022 is the next best option in Windows Server. Hyper-V VM must be enabled with nested virtualization.
+
+If Linux OS is possible, we recommend Ubuntu Server 20.04 LTS.
+
+### Host Applications/Software
+
+In the case of Windows Server Standard Core Edition SAC release:
+- WSL2
+- Ubuntu/Debian in WSL2
+- k3s/microk8s in WSL2
+
+In the case of Windows Server Standard Edition LTSC release:
+- Hyper-V VM with nested virtualization
+- Ubuntu 20.04 LTS in Hyper-V
+- k3s/microk8s in Ubuntu Hyper-V VM
+
+In the case of Linux OS
+- k3s
 
 ## Network
 
 {Please list here the network configuration that will be required, if any}
+
+With HA setup, we need network configuration such that each node can access other node via private subnet address (internal address).
+By default each node needs to be able to have outgoing traffic to the internet.
+One Ingress/Load Balancer/Application Gateway (with public IP address) must exists that serves as a gateway to route incoming traffic to the k8s cluster nodes in these private subnet.
