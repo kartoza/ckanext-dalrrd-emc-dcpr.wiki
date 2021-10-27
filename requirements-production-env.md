@@ -4,7 +4,7 @@ This page lists the requirements that we expect the production environment to me
 
 {Please list here the number of nodes and their minimum specs (cpu, RAM)}
 
-For k8s based deployment, we recommend 3 nodes at minimum for High Availability setup.
+For k8s based deployment, we recommend 3 Kubernetes nodes at minimum for High Availability setup.
 
 For CPU computes, total minimum required:
 - 1 for ckan-web
@@ -28,11 +28,18 @@ If in the future the production env needs more replicas/sharding instance, it is
 
 For RAM requirements, 8GB is minimum for each node. One node needs to have 16GB at minimum for dedicated solr pod/job.
 
+Note that these are the compute and RAM requirements that needs to be given to the WLS 2 instance or Hyper-V VM in each node.
+
+As a rule of thumb, we reserved 5 GB RAM and 2 physical cores for the host.
+The minimum physical server configuration if we are using Windows becomes:
+
+3 nodes of: 6 CPU/ 13 GB RAM + 6 CPU/ 13 GB RAM + 10 CPU / 21 GB RAM
+
 ## Storage nodes
 
 {Please list here the capacity of the storage nodes, if any}
 
-But preferably all nodes uses SSDs.
+Preferably all nodes uses SSDs.
 Runtime images uses 40GB at minimum for each node in the main partition/volume.
 Secondary partition/volumes can be used as the application data storage, which sizes depends on the dataset used.
 
@@ -63,6 +70,12 @@ In the case of Windows Server Standard Edition LTSC release:
 In the case of Linux OS
 - k3s
 
+### VM setup
+
+In each node, if we use Windows Server, we only need either one WSL2 instance if it is available, or one Hyper-V VM instance.
+The VM instance need to have maximum resources available from the host.
+Reserve 2 CPU and 5 GB RAM for the host. 
+
 ### Helper Application
 
 This application is installed so that the server maintainer can have easier access to the application/k8s production environment:
@@ -76,3 +89,23 @@ This application is installed so that the server maintainer can have easier acce
 With HA setup, we need network configuration such that each node can access other node via private subnet address (internal address).
 By default each node needs to be able to have outgoing traffic to the internet.
 One Ingress/Load Balancer/Application Gateway (with public IP address) must exists that serves as a gateway to route incoming traffic to the k8s cluster nodes in these private subnet.
+
+
+## Summary
+
+For a Windows Server based deployment with k8s in a VM, the following table is the minimum physical configuration for High Availability setup
+
+|Server|CPU|RAM|
+|---|---|---|
+|Server 1 | 6 | 13 GB |
+|Server 2 | 6 | 13 GB |
+|Processing-heavy server | 10 | 21 GB |
+
+It is best to rounded up to the nearest available spec so we have more headroom for High Availability, in case further pod scaling/sharding is needed.
+
+For each VM in the server, allocate 40 GB at minimum for the main partition, preferably using physical SSD.
+Take into account size of storage needed to store application data and multiply by 2 (for fail-over replicas). Attach this as secondary storage in the VM.
+
+Network Storage might be needed as a backup target for the cluster and application data.
+
+Physical network setup should be arranged in a way that all these servers are in one co-located private subnet with static IP address for fast connection. One Load Balancer/Ingress/Application Gateway with public IP address is needed to route the traffic from the internet to the Kubernetes cluster nodes.
