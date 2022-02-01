@@ -28,8 +28,8 @@ As described on _Table2 - Core metadata for geographic datasets_
 | Metadata standard version | Conditional | **No** | To be implemented |
 | **Metadata language** | **Mandatory** | **No** | To be implemented |
 | **Metadata character set** | **Mandatory** | **No** | To be implemented |
-| Metadata point of contact | Mandatory | **Yes** |
-| Metadata date stamp | Mandatory | **Yes** |
+| Metadata point of contact | Mandatory | Yes |
+| Metadata date stamp | Mandatory | Yes |
 
 
 ## Additional elements
