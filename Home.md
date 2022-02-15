@@ -5,3 +5,4 @@ Welcome to the ckanext-dalrrd-emc-dcpr wiki!
 - [Requirements for production environment](wiki/requirements-production-env)
 - [Skills required to maintain the system](wiki/maintenance-skills)
 - [SANS 1878 research](sans-1878-research)
+- [API examples](api-examples)
