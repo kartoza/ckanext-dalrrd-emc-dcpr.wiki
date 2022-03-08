@@ -1,5 +1,3 @@
-# System User Roles
-
 | Id | Name | Description | Tracked in |
 | -- | ---- | ----------- | ---------- |
 | R1 | Anonymous user | An anonymous user shall have search and viewing capabilities over public metadata records of the EMC. This user role is not required to register on the EMC. It is also not a member of any organization. The system will gather general data analytics about usage patterns, in a privacy-minded way. The system will not collect any personal data from anonymous users. This role is also able to search and view DCPR records which have already been moderated. | Does not require custom development - Provided by CKAN
