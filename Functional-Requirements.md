@@ -47,48 +47,48 @@
 | RF37 | Add harvester of remote source of metadata records (admin) | :green_circle: |
 | RF38 | Delete existing harvester of remote source of metadata records (admin) | :green_circle: | 
 | RF39 | Configure harvesting of remote source of metadata records. (admin) | :green_circle: |
-| RF40 | Create a new organization on the system |
-| RF41 | Modify owned organization |
-| RF42 | Modify non-owned organization |
-| RF43 | Delete owned organization |
-| RF44 | Delete non-owned organization |
-| RF45 | Assign membership to owned organization |
-| RF46 | Modify role of owned organization member |
-| RF47 | Assign membership to non-owned organization |
-| RF48 | Revoke membership to owned organization |
-| RF49 | Revoke membership to non-owned organization |
-| RF50 | Manage role of owned organization member |
-| RF51 | Manage role of non-owned organization member |
-| RF52 | View and search moderated DCPR records. |
-| RF53 | View and search owned unsubmitted DCPR records.<br /><br />DCPR creators shall be able to view and search for their own records regardless of their submission or moderation status. |
-| RF54 | Create DCPR record<br /><br />Registered users shall be allowed to create new DCPR records. After creation, these records shall be submitted for moderation, at which point they become public. |
-| RF55 | Create DCPR record with contents of Form E1 (see Annexure A). |
-| RF56 | Create DCPR record with contents of Form E2 (see Annexure B). |
-| RF57 | Create DCPR record with contents of Form F (see Annexure C). |
-| RF58 | Modify owned unsubmitted DCPR record |
-| RF59 | Delete owned unsubmitted DCPR record |
-| RF60 | Delete owned submitted DCPR record<br /><br />Once a DCPR record has been submitted for moderation it becomes immutable and cannot be deleted by any user role (except for the system administrator). |
-| RF61 | Submit owned DCPR record for approval |
-| RF62 | Add additional information to non-owned submitted DCPR record.<br /><br />During the DCPR revision and moderation workflow process, user roles that represent NSIF and CSI (R6, R7) shall be allowed to add additional notes to the relevant DCPR record. This shall be possible while the record has not been set to a terminal status. Once a record has been moderated, then it shall become immutable. |
-| RF63 | Moderate (approve/deny) submitted DCPR record.<br /><br />Moderation of a submitted DCPR record shall be the exclusive responsibility of the CSI representative user role (R7). |
-| RF64 | Modify previously moderated DCPR record.<br /><br />DCPR records that have been moderated become immutable, i.e. cannot be modified anymore (not even by the system administrator).
-| RF65 | Delete moderated DCPR record<br /><br />DCPR records that have been moderated are immutable and cannot be deleted (except for the system administrator). This operation shall leave an audit trail on the system. |
-| RF66 | View and search non-owned and unsubmitted DCPR records<br /><br />DCPR records that have not been submitted for moderation are private and can only be searched and viewed by their creator (and the system administrator). |
-| RF67 | Modify non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be edited by their creator (or by the system administrator). |
-| RF68 | Delete non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be deleted by their creator (or by the system administrator). |
-| RF69 | Delete non-owned submitted DCPR record<br /><br />Submitted DCPR records cannot be deleted by normal users |
-| RF70 | Submit non-owned DCPR record for moderation<br /><br />A DCPR record can only be submitted for moderation by its creator or by the system administrator |
-| RF71 | Receive system notifications.<br /><br />Registered users shall be sent relevant system notifications, in accordance with their preference. Notifications shall be sent to user’s email address. |
-| RF72 | Configure system notifications.<br /><br />Registered users shall be able to enable/disable the various automated system notifications described in the requirements below. |
-| RF73 | Be notified of the creation of new metadata records, according to a set of filtering criteria.<br /><br />Metadata records shall always be owned by an organization. As such metadata notifications about actions performed on datasets that are not public shall apply only to users that are members of the relevant organization. |
-| RF74 | Be notified of the publication of new metadata records according to a set of filtering criteria. |
-| RF75 | Be notified of the publication of new DCPR records according to a set of filtering criteria. |
-| RF76 | Be notified about status changes in an owned submitted DCPR request. |
-| RF77 | Be notified about pending DCPR records that need review or moderation. |
-| RF78 | View and search the online Documentation section |
-| RF79 | View and search the Frequently Asked Questions section |
-| RF80 | Create tickets on the system helpdesk |
-| RF81 | Edit the Documentation section |
-| RF82 | Edit the Frequently Asked Questions section |
-| RF83 | View other public sections of the portal |
-| RF84 | Edit other public sections of the portal |
+| RF40 | Create a new organization on the system | :green_circle: |
+| RF41 | Modify owned organization | :green_circle: |
+| RF42 | Modify non-owned organization | :green_circle: |
+| RF43 | Delete owned organization | :green_circle: |
+| RF44 | Delete non-owned organization | :green_circle: |
+| RF45 | Assign membership to owned organization | :green_circle: |
+| RF46 | Modify role of owned organization member | :green_circle: |
+| RF47 | Assign membership to non-owned organization | :green_circle: |
+| RF48 | Revoke membership to owned organization | :green_circle: |
+| RF49 | Revoke membership to non-owned organization | :green_circle: |
+| RF50 | Manage role of owned organization member | :green_circle: |
+| RF51 | Manage role of non-owned organization member | :green_circle: |
+| RF52 | View and search moderated DCPR records. | :red_circle: |
+| RF53 | View and search owned unsubmitted DCPR records.<br /><br />DCPR creators shall be able to view and search for their own records regardless of their submission or moderation status. | :red_circle: |
+| RF54 | Create DCPR record<br /><br />Registered users shall be allowed to create new DCPR records. After creation, these records shall be submitted for moderation, at which point they become public. | :red_circle: |
+| RF55 | Create DCPR record with contents of Form E1 (see Annexure A). | :red_circle: |
+| RF56 | Create DCPR record with contents of Form E2 (see Annexure B). | :red_circle: |
+| RF57 | Create DCPR record with contents of Form F (see Annexure C). | :red_circle: |
+| RF58 | Modify owned unsubmitted DCPR record | :red_circle: |
+| RF59 | Delete owned unsubmitted DCPR record | :red_circle: |
+| RF60 | Delete owned submitted DCPR record<br /><br />Once a DCPR record has been submitted for moderation it becomes immutable and cannot be deleted by any user role (except for the system administrator). | :red_circle: |
+| RF61 | Submit owned DCPR record for approval | :red_circle: |
+| RF62 | Add additional information to non-owned submitted DCPR record.<br /><br />During the DCPR revision and moderation workflow process, user roles that represent NSIF and CSI (R6, R7) shall be allowed to add additional notes to the relevant DCPR record. This shall be possible while the record has not been set to a terminal status. Once a record has been moderated, then it shall become immutable. | :red_circle: |
+| RF63 | Moderate (approve/deny) submitted DCPR record.<br /><br />Moderation of a submitted DCPR record shall be the exclusive responsibility of the CSI representative user role (R7). | :red_circle: |
+| RF64 | Modify previously moderated DCPR record.<br /><br />DCPR records that have been moderated become immutable, i.e. cannot be modified anymore (not even by the system administrator). :red_circle: |
+| RF65 | Delete moderated DCPR record<br /><br />DCPR records that have been moderated are immutable and cannot be deleted (except for the system administrator). This operation shall leave an audit trail on the system. | :red_circle: |
+| RF66 | View and search non-owned and unsubmitted DCPR records<br /><br />DCPR records that have not been submitted for moderation are private and can only be searched and viewed by their creator (and the system administrator). | :red_circle: |
+| RF67 | Modify non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be edited by their creator (or by the system administrator). | :red_circle: |
+| RF68 | Delete non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be deleted by their creator (or by the system administrator). | :red_circle: |
+| RF69 | Delete non-owned submitted DCPR record<br /><br />Submitted DCPR records cannot be deleted by normal users | :red_circle: |
+| RF70 | Submit non-owned DCPR record for moderation<br /><br />A DCPR record can only be submitted for moderation by its creator or by the system administrator | :red_circle: |
+| RF71 | Receive system notifications.<br /><br />Registered users shall be sent relevant system notifications, in accordance with their preference. Notifications shall be sent to user’s email address. | :green_circle: |
+| RF72 | Configure system notifications.<br /><br />Registered users shall be able to enable/disable the various automated system notifications described in the requirements below. | :green_circle: |
+| RF73 | Be notified of the creation of new metadata records, according to a set of filtering criteria.<br /><br />Metadata records shall always be owned by an organization. As such metadata notifications about actions performed on datasets that are not public shall apply only to users that are members of the relevant organization. | :green_circle: |
+| RF74 | Be notified of the publication of new metadata records according to a set of filtering criteria. | :green_circle: |
+| RF75 | Be notified of the publication of new DCPR records according to a set of filtering criteria. | :red_circle: |
+| RF76 | Be notified about status changes in an owned submitted DCPR request. | :red_circle: |
+| RF77 | Be notified about pending DCPR records that need review or moderation. | :red_circle: |
+| RF78 | View and search the online Documentation section | :red_circle: |
+| RF79 | View and search the Frequently Asked Questions section | :red_circle: |
+| RF80 | Create tickets on the system helpdesk | :red_circle: |
+| RF81 | Edit the Documentation section | :red_circle: |
+| RF82 | Edit the Frequently Asked Questions section | :red_circle: |
+| RF83 | View other public sections of the portal | :green_circle: |
+| RF84 | Edit other public sections of the portal | :green_circle: |
