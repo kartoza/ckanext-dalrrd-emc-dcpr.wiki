@@ -4,7 +4,7 @@ This page lists the the user roles and requirements that we are aiming to meet. 
 
 - [System User Roles](System-User-Roles)
 - [General Requirements](General-Requirements)
-- [Functional Requirements](wiki/functional-requirements)
+- [Functional Requirements](Functional-Requirements)
 - [Non-functional Requirements](wiki/non-functional-requirements)
 
 ### [General Requirements](general-requirements)
