@@ -1,8 +1,8 @@
 ## Overall Implementation status
 
-- Implemented fully (:green_circle:):  
-- Implemented partially (:yellow_circle:): 
-- Not implemented (:red_circle:): 
+- Implemented fully (:green_circle:):  ?/84
+- Implemented partially (:yellow_circle:): ?/84
+- Not implemented (:red_circle:): ?/84
 
 ---
 
@@ -22,31 +22,31 @@
 | RF12 | Delete non-owned saved searches (admin role) | :green_circle: |
 | RF13 | View and search both public and private metadata records in owned organization. Users that are members of an organization shall be able to view and search all metadata records that belong to the organization, regardless of their publication status. | :green_circle: |
 | RF14 | View and search private metadata records in non-owned organization. (admin) | :green_circle: |
-| RF15 | Self register on the system.<br /><br />Anonymous users (R1) shall be able to self-register on the EMC in order to become Registered users (R2). Once a user has been registered it can be made a member of existing organizations and be given an organization-specific role. Membership shall be granted by metadata publishers (R5) and system administrators (R9). |
-| RF16 | Manage own user profile.<br /><br />Users that are granted a privileged role (R4, R5, R6, R7) must provide affiliation details on their user profile. These details shall characterize the user’s professional title and main job occupation within their respective organizations. |
-| RF17 | Manage non-owned user profile.<br /><br />A user’s profile shall only be modifiable by the user or by the system administrator. |
-| RF18 | Report errors with a metadata record or its underlying datasets.<br /><br />When a fault in a metadata record or in the underlying dataset(s) is detected, any user shall be able to notify the responsible party for the metadata record in order to inform him of the problem. This shall be done by means of submission of an electronic form that complies with Form D. |
-| RF19 | View simple system usage statistics<br /><br />All users of the system shall be able to visualize simple usage statistics in the portal. |
-| RF20 | View granular statistics on system usage and data |
-| RF21 | Generate reports about system data |
-| RF22 | Create dataset metadata record in owned organization.<br /><br />Metadata records shall conform to the SANS 1878 standard, which is also based on ISO19115 and ISO 19139.<br /><br />When created by user role Metadata Editor (R4), datasets shall always be created with a private status, so that they do not become published until a user with Metadata Publisher (R6) role approves them. |
-| RF23 | Create dataset metadata record interactively via the system UI.<br /><br />Metadata records created as specified in RF19. |
-| RF24 | Create dataset metadata record programatically via the system API.<br /><br />Metadata records created as specified in RF19.
-| RF25 | Create dataset metadata record programatically by means of performing harvesting on remote metadata catalogues.<br /><br />Harvesting support shall be able to extract records from the following remote services:<br /><br/>- CKAN service<br />- Generic CSW service<br />- ESRI ArcCatalog service<br />-DataCITE service (in order to preserve compatibility with the previous EMC system)<br /><br />Metadata records created as specified in RF19.
-| RF26 | Perform bulk import of metadata records via the system CLI. |
-| RF27 | Edit owned dataset metadata record |
-| RF28 | Edit dataset metadata record interactively via the system UI |
-| RF29 | Edit dataset metadata record via the system API. |
-| RF30 | Delete owned dataset metadata record that is private. |
-| RF31 | Delete owned dataset metadata record that has been published. |
-| RF32 | Publish owned dataset metadata record.<br /><br />Publishing a metadata record corresponds to making it visible to anonymous users (R1) |
-| RF33 | Create dataset in non-owned organization. (role R9) |
-| RF34 | Edit non-owned dataset. (role R9) |
-| RF35 | Delete non-owned dataset. (role R9) |
-| RF36 | Publish non-owned dataset. (role R9) |
-| RF37 | Add harvester of remote source of metadata records |
-| RF38 | Delete existing harvester of remote source of metadata records |
-| RF39 | Configure harvesting of remote source of metadata records. |
+| RF15 | Self register on the system.<br /><br />Anonymous users (R1) shall be able to self-register on the EMC in order to become Registered users (R2). Once a user has been registered it can be made a member of existing organizations and be given an organization-specific role. Membership shall be granted by metadata publishers (R5) and system administrators (R9). | :green_circle: |
+| RF16 | Manage own user profile.<br /><br />Users that are granted a privileged role (R4, R5, R6, R7) must provide affiliation details on their user profile. These details shall characterize the user’s professional title and main job occupation within their respective organizations. | :red_circle: |
+| RF17 | Manage non-owned user profile.<br /><br />A user’s profile shall only be modifiable by the user or by the system administrator. | :green_circle: |
+| RF18 | Report errors with a metadata record or its underlying datasets.<br /><br />When a fault in a metadata record or in the underlying dataset(s) is detected, any user shall be able to notify the responsible party for the metadata record in order to inform him of the problem. This shall be done by means of submission of an electronic form that complies with Form D. | :red_circle: |
+| RF19 | View simple system usage statistics<br /><br />All users of the system shall be able to visualize simple usage statistics in the portal. | :green_circle: |
+| RF20 | View granular statistics on system usage and data | :red_circle: |
+| RF21 | Generate reports about system data | :red_circle: |
+| RF22 | Create dataset metadata record in owned organization.<br /><br />Metadata records shall conform to the SANS 1878 standard, which is also based on ISO19115 and ISO 19139.<br /><br />When created by user role Metadata Editor (R4), datasets shall always be created with a private status, so that they do not become published until a user with Metadata Publisher (R6) role approves them. | :green_circle: |
+| RF23 | Create dataset metadata record interactively via the system UI.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
+| RF24 | Create dataset metadata record programatically via the system API.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
+| RF25 | Create dataset metadata record programatically by means of performing harvesting on remote metadata catalogues.<br /><br />Harvesting support shall be able to extract records from the following remote services:<br /><br/>- CKAN service<br />- Generic CSW service<br />- ESRI ArcCatalog service<br />-DataCITE service (in order to preserve compatibility with the previous EMC system)<br /><br />Metadata records created as specified in RF19. | :red_circle: |
+| RF26 | Perform bulk import of metadata records via the system CLI. | :red_circle: |
+| RF27 | Edit owned dataset metadata record | :green_circle: |
+| RF28 | Edit dataset metadata record interactively via the system UI | :green_circle: |
+| RF29 | Edit dataset metadata record via the system API. | :green_circle: |
+| RF30 | Delete owned dataset metadata record that is private. | :green_circle: |
+| RF31 | Delete owned dataset metadata record that has been published. (publisher and admin) | :green_circle: |
+| RF32 | Publish owned dataset metadata record.<br /><br />Publishing a metadata record corresponds to making it visible to anonymous users (R1) (publisher, admin) | :green_circle: |
+| RF33 | Create dataset in non-owned organization. (role R9) | :green_circle: |
+| RF34 | Edit non-owned dataset. (role R9) | :green_circle: |
+| RF35 | Delete non-owned dataset. (role R9) | :green_circle: |
+| RF36 | Publish non-owned dataset. (role R9) | :green_circle: |
+| RF37 | Add harvester of remote source of metadata records (admin) | :green_circle: |
+| RF38 | Delete existing harvester of remote source of metadata records (admin) | :green_circle: | 
+| RF39 | Configure harvesting of remote source of metadata records. (admin) | :green_circle: |
 | RF40 | Create a new organization on the system |
 | RF41 | Modify owned organization |
 | RF42 | Modify non-owned organization |
