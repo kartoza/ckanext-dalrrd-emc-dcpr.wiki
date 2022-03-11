@@ -1,14 +1,9 @@
 ## Overall Implementation status
 
-EMC
 - Implemented fully (:green_circle:):  46/84
 - Implemented partially (:yellow_circle:): 4/84
 - Not implemented (:red_circle:): 34/84
 
-DCPR
-- Implemented fully (:green_circle:):  46/84
-- Implemented partially (:yellow_circle:): 4/84
-- Not implemented (:red_circle:): 34/84
 
 ---
 
