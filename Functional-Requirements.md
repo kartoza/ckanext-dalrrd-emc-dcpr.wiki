@@ -86,10 +86,10 @@
 | RF75 | Be notified of the publication of new DCPR records according to a set of filtering criteria. | :red_circle: |
 | RF76 | Be notified about status changes in an owned submitted DCPR request. | :red_circle: |
 | RF77 | Be notified about pending DCPR records that need review or moderation. | :red_circle: |
-| RF78 | View and search the online Documentation section | :red_circle: |
-| RF79 | View and search the Frequently Asked Questions section | :red_circle: |
-| RF80 | Create tickets on the system helpdesk | :red_circle: |
-| RF81 | Edit the Documentation section | :red_circle: |
-| RF82 | Edit the Frequently Asked Questions section | :red_circle: |
+| RF78 | View and search the online Documentation section | :green_circle: |
+| RF79 | View and search the Frequently Asked Questions section | :green_circle: |
+| RF80 | Create tickets on the system helpdesk | :green_circle: |
+| RF81 | Edit the Documentation section | :green_circle: |
+| RF82 | Edit the Frequently Asked Questions section | :green_circle: |
 | RF83 | View other public sections of the portal | :green_circle: |
 | RF84 | Edit other public sections of the portal | :green_circle: |
