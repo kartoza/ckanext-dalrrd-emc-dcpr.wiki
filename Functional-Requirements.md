@@ -1,8 +1,8 @@
 ## Overall Implementation status
 
-- Implemented fully (:green_circle:):  51/84
-- Implemented partially (:yellow_circle:): 4/84
-- Not implemented (:red_circle:): 34/84
+- Implemented fully (:green_circle:):  51/84 = 61 %
+- Implemented partially (:yellow_circle:): 4/84 = 4 %
+- Not implemented (:red_circle:): 29/84 = 35 %
 
 
 ---
