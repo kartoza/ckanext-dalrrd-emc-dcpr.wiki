@@ -6,4 +6,5 @@ Welcome to the ckanext-dalrrd-emc-dcpr wiki!
 - [Skills required to maintain the system](wiki/maintenance-skills)
 - [SANS 1878 research](sans-1878-research)
 - [API examples](api-examples)
+- [Querying the CKAN DB](query-ckan-db)
 - [CKAN spatial notes](ckan-spatial-notes)
