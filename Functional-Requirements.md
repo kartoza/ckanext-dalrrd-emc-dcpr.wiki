@@ -1,8 +1,8 @@
 ## Overall Implementation status
 
-- Implemented fully (:green_circle:):  51/84 = 61 %
+- Implemented fully (:green_circle:):  52/84 = 63 %
 - Implemented partially (:yellow_circle:): 4/84 = 4 %
-- Not implemented (:red_circle:): 29/84 = 35 %
+- Not implemented (:red_circle:): 28/84 = 33 %
 
 
 ---
@@ -24,7 +24,7 @@
 | RF13 | View and search both public and private metadata records in owned organization. Users that are members of an organization shall be able to view and search all metadata records that belong to the organization, regardless of their publication status. | :green_circle: |
 | RF14 | View and search private metadata records in non-owned organization. (admin) | :green_circle: |
 | RF15 | Self register on the system.<br /><br />Anonymous users (R1) shall be able to self-register on the EMC in order to become Registered users (R2). Once a user has been registered it can be made a member of existing organizations and be given an organization-specific role. Membership shall be granted by metadata publishers (R5) and system administrators (R9). | :green_circle: |
-| RF16 | Manage own user profile.<br /><br />Users that are granted a privileged role (R4, R5, R6, R7) must provide affiliation details on their user profile. These details shall characterize the user’s professional title and main job occupation within their respective organizations. | :red_circle: |
+| RF16 | Manage own user profile.<br /><br />Users that are granted a privileged role (R4, R5, R6, R7) must provide affiliation details on their user profile. These details shall characterize the user’s professional title and main job occupation within their respective organizations. | :green_circle: |
 | RF17 | Manage non-owned user profile.<br /><br />A user’s profile shall only be modifiable by the user or by the system administrator. | :green_circle: |
 | RF18 | Report errors with a metadata record or its underlying datasets.<br /><br />When a fault in a metadata record or in the underlying dataset(s) is detected, any user shall be able to notify the responsible party for the metadata record in order to inform him of the problem. This shall be done by means of submission of an electronic form that complies with Form D. | :red_circle: |
 | RF19 | View simple system usage statistics<br /><br />All users of the system shall be able to visualize simple usage statistics in the portal. | :green_circle: |
