@@ -34,7 +34,7 @@
 | RF23 | Create dataset metadata record interactively via the system UI.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
 | RF24 | Create dataset metadata record programatically via the system API.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
 | RF25 | Create dataset metadata record programatically by means of performing harvesting on remote metadata catalogues.<br /><br />Harvesting support shall be able to extract records from the following remote services:<br /><br/>- CKAN service<br />- Generic CSW service<br />- ESRI ArcCatalog service<br />-DataCITE service (in order to preserve compatibility with the previous EMC system)<br /><br />Metadata records created as specified in RF19. | :red_circle: |
-| RF26 | Perform bulk import of metadata records via the system CLI. | :red_circle: |
+| RF26 | Perform bulk import of metadata records via the system CLI. | :green_circle: |
 | RF27 | Edit owned dataset metadata record | :green_circle: |
 | RF28 | Edit dataset metadata record interactively via the system UI | :green_circle: |
 | RF29 | Edit dataset metadata record via the system API. | :green_circle: |
