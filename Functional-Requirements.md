@@ -1,7 +1,7 @@
 ## Overall Implementation status
 
-- Implemented fully (:green_circle:):  74/84 = 88 %
-- Implemented partially (:yellow_circle:): 4/84 = 5 %
+- Implemented fully (:green_circle:):  75/84 = 89 %
+- Implemented partially (:yellow_circle:): 3/84 = 4 %
 - Not implemented (:red_circle:): 6/84 = 7 %
 
 
@@ -15,7 +15,7 @@
 | RF04 | Search for existing metadata records or DCPR records by spatial extent. Spatial extent searches shall enable intersecting existing catalogue records’ own spatial extent with a user-supplied spatial query. This spatial query can take the form of one of the following:<br /><br />a) Arbitrary bounding box – User provides a rectangular area of interest by either drawing on an interactive map or providing a set of geographical coordinates;<br /><br />b) Known geometry – User selects one of the pre-existing spatial layers available in the system and then selects the feature to use as a spatial filter. The system shall feature at least the following spatial layers for filtering: National boundaries, Regional boundaries, Municipal boundaries;<br /><br />c) Proximity – User is able to select a point on an interactive map and draw a buffer area around that point, based on a proximity radius. The resulting circular geometry is used as the catalogue metadata spatial extent filter. | :yellow_circle: |
 | RF05 | Search for existing metadata records or DCPR records by organization. | :green_circle: 
 | RF06 | Search for existing metadata records by theme. The system shall support at least the following themes: a) SASDI theme; b) UN-GGIM fundamental data theme. | :green_circle: |
-| RF07 | Search for existing metadata records or DCPR records by arbitrary keywords. | :yellow_circle: |
+| RF07 | Search for existing metadata records or DCPR records by arbitrary keywords. | :green_circle: |
 | RF08 | Combine several search filters in order to refine search operations. The system shall allow performing a logical addition of the search filters discussed on requirements RF02, RF03, RF04, RF05, RF06 and RF07 | :green_circle: |
 | RF09 | Search results shall present, for each catalogue record that is part of the search result set, the following properties: a) Graphical thumbnail; b) Spatial bounding box; c) Title; d) Abstract; e) Relevant date; f) User interface control to access further metadata details about the record; g) User interface control to access underlying dataset, if available online | :yellow_circle: |
 | RF10 | Create saved searches. Registered users shall be able to save search parameters in order to be able to reproduce a search query at a future date. | :red_circle: |
