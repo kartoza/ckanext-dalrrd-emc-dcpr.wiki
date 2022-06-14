@@ -1,7 +1,7 @@
 ## Overall Implementation status
 
-- Implemented fully (:green_circle:):  66/84 = 79 %
-- Implemented partially (:yellow_circle:): 12/84 = 14 %
+- Implemented fully (:green_circle:):  74/84 = 88 %
+- Implemented partially (:yellow_circle:): 4/84 = 5 %
 - Not implemented (:red_circle:): 6/84 = 7 %
 
 
@@ -68,22 +68,22 @@
 | RF57 | Create DCPR record with contents of Form F (see Annexure C). | :red_circle: |
 | RF58 | Modify owned unsubmitted DCPR record | :green_circle: |
 | RF59 | Delete owned unsubmitted DCPR record | :green_circle: |
-| RF60 | Delete owned submitted DCPR record<br /><br />Once a DCPR record has been submitted for moderation it becomes immutable and cannot be deleted by any user role (except for the system administrator). | :yellow_circle: |
+| RF60 | Delete owned submitted DCPR record<br /><br />Once a DCPR record has been submitted for moderation it becomes immutable and cannot be deleted by any user role (except for the system administrator). | :green_circle: |
 | RF61 | Submit owned DCPR record for approval | :green_circle: |
 | RF62 | Add additional information to non-owned submitted DCPR record.<br /><br />During the DCPR revision and moderation workflow process, user roles that represent NSIF and CSI (R6, R7) shall be allowed to add additional notes to the relevant DCPR record. This shall be possible while the record has not been set to a terminal status. Once a record has been moderated, then it shall become immutable. | :green_circle: |
 | RF63 | Moderate (approve/deny) submitted DCPR record.<br /><br />Moderation of a submitted DCPR record shall be the exclusive responsibility of the CSI representative user role (R7). | :green_circle: |
-| RF64 | Modify previously moderated DCPR record.<br /><br />DCPR records that have been moderated become immutable, i.e. cannot be modified anymore (not even by the system administrator). | :yellow_circle: |
-| RF65 | Delete moderated DCPR record<br /><br />DCPR records that have been moderated are immutable and cannot be deleted (except for the system administrator). This operation shall leave an audit trail on the system. | :yellow_circle: |
-| RF66 | View and search non-owned and unsubmitted DCPR records<br /><br />DCPR records that have not been submitted for moderation are private and can only be searched and viewed by their creator (and the system administrator). | :yellow_circle: |
-| RF67 | Modify non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be edited by their creator (or by the system administrator). | :yellow_circle: |
-| RF68 | Delete non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be deleted by their creator (or by the system administrator). | :yellow_circle: |
+| RF64 | Modify previously moderated DCPR record.<br /><br />DCPR records that have been moderated become immutable, i.e. cannot be modified anymore (not even by the system administrator). | :green_circle: |
+| RF65 | Delete moderated DCPR record<br /><br />DCPR records that have been moderated are immutable and cannot be deleted (except for the system administrator). This operation shall leave an audit trail on the system. | :green_circle: |
+| RF66 | View and search non-owned and unsubmitted DCPR records<br /><br />DCPR records that have not been submitted for moderation are private and can only be searched and viewed by their creator (and the system administrator). | :green_circle: |
+| RF67 | Modify non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be edited by their creator (or by the system administrator). | :green_circle: |
+| RF68 | Delete non-owned unsubmitted DCPR record<br /><br />DCPR records that have not been submitted for moderation are private and can only be deleted by their creator (or by the system administrator). | :green_circle: |
 | RF69 | Delete non-owned submitted DCPR record<br /><br />Submitted DCPR records cannot be deleted by normal users | :green_circle: |
-| RF70 | Submit non-owned DCPR record for moderation<br /><br />A DCPR record can only be submitted for moderation by its creator or by the system administrator | :yellow_circle: |
+| RF70 | Submit non-owned DCPR record for moderation<br /><br />A DCPR record can only be submitted for moderation by its creator or by the system administrator | :green_circle: |
 | RF71 | Receive system notifications.<br /><br />Registered users shall be sent relevant system notifications, in accordance with their preference. Notifications shall be sent to user’s email address. | :green_circle: |
 | RF72 | Configure system notifications.<br /><br />Registered users shall be able to enable/disable the various automated system notifications described in the requirements below. | :green_circle: |
 | RF73 | Be notified of the creation of new metadata records, according to a set of filtering criteria.<br /><br />Metadata records shall always be owned by an organization. As such metadata notifications about actions performed on datasets that are not public shall apply only to users that are members of the relevant organization. | :green_circle: |
 | RF74 | Be notified of the publication of new metadata records according to a set of filtering criteria. | :green_circle: |
-| RF75 | Be notified of the publication of new DCPR records according to a set of filtering criteria. | :yellow_circle: |
+| RF75 | Be notified of the publication of new DCPR records according to a set of filtering criteria. | :green_circle: |
 | RF76 | Be notified about status changes in an owned submitted DCPR request. | :green_circle: |
 | RF77 | Be notified about pending DCPR records that need review or moderation. | :green_circle: |
 | RF78 | View and search the online Documentation section | :green_circle: |
