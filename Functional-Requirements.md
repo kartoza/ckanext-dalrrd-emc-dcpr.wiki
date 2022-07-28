@@ -2,11 +2,9 @@
 
 - **Mostly implemented (:green_circle: + :yellow_circle: ): 80/84 = 95 %**
 
-  - Implemented fully (:green_circle:):  75/84 = 89 %
+  - Implemented fully (:green_circle:):  76/84 = 90 %
   - Implemented partially (:yellow_circle:): 5/84 = 6 %
   - Not implemented (:red_circle:): 4/84 = 5 %
-
-
 
 ---
 
@@ -20,7 +18,7 @@
 | RF06 | Search for existing metadata records by theme. The system shall support at least the following themes: a) SASDI theme; b) UN-GGIM fundamental data theme. | :green_circle: |
 | RF07 | Search for existing metadata records or DCPR records by arbitrary keywords. | :green_circle: |
 | RF08 | Combine several search filters in order to refine search operations. The system shall allow performing a logical addition of the search filters discussed on requirements RF02, RF03, RF04, RF05, RF06 and RF07 | :green_circle: |
-| RF09 | Search results shall present, for each catalogue record that is part of the search result set, the following properties: a) Graphical thumbnail; b) Spatial bounding box; c) Title; d) Abstract; e) Relevant date; f) User interface control to access further metadata details about the record; g) User interface control to access underlying dataset, if available online | :yellow_circle: |
+| RF09 | Search results shall present, for each catalogue record that is part of the search result set, the following properties: a) Graphical thumbnail; b) Spatial bounding box; c) Title; d) Abstract; e) Relevant date; f) User interface control to access further metadata details about the record; g) User interface control to access underlying dataset, if available online | :green_circle: |
 | RF10 | Create saved searches. Registered users shall be able to save search parameters in order to be able to reproduce a search query at a future date. | :red_circle: |
 | RF11 | Delete owned saved searches. | :green_circle: |
 | RF12 | Delete non-owned saved searches (admin role) | :green_circle: |
