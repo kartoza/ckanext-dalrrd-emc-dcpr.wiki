@@ -3,7 +3,7 @@
 - **Mostly implemented (:green_circle: + :yellow_circle: ): 80/84 = 95 %**
 
   - Implemented fully (:green_circle:):  76/84 = 90 %
-  - Implemented partially (:yellow_circle:): 5/84 = 6 %
+  - Implemented partially (:yellow_circle:): 4/84 = 5 %
   - Not implemented (:red_circle:): 4/84 = 5 %
 
 ---
@@ -32,9 +32,9 @@
 | RF20 | View granular statistics on system usage and data | :red_circle: |
 | RF21 | Generate reports about system data | :red_circle: |
 | RF22 | Create dataset metadata record in owned organization.<br /><br />Metadata records shall conform to the SANS 1878 standard, which is also based on ISO19115 and ISO 19139.<br /><br />When created by user role Metadata Editor (R4), datasets shall always be created with a private status, so that they do not become published until a user with Metadata Publisher (R6) role approves them. | :green_circle: |
-| RF23 | Create dataset metadata record interactively via the system UI.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
-| RF24 | Create dataset metadata record programatically via the system API.<br /><br />Metadata records created as specified in RF19. | :green_circle: |
-| RF25 | Create dataset metadata record programatically by means of performing harvesting on remote metadata catalogues.<br /><br />Harvesting support shall be able to extract records from the following remote services:<br /><br/>- CKAN service<br />- Generic CSW service<br />- ESRI ArcCatalog service<br />-~~DataCITE service (in order to preserve compatibility with the previous EMC system)~~<br /><br />Metadata records created as specified in RF19. | :yellow_circle: |
+| RF23 | Create dataset metadata record interactively via the system UI.<br /><br />Metadata records created as specified in RF22. | :green_circle: |
+| RF24 | Create dataset metadata record programatically via the system API.<br /><br />Metadata records created as specified in RF22. | :green_circle: |
+| RF25 | Create dataset metadata record programatically by means of performing harvesting on remote metadata catalogues.<br /><br />Harvesting support shall be able to extract records from the following remote services:<br /><br/>- CKAN service<br />- Generic CSW service<br />- ESRI ArcCatalog service<br />-~~DataCITE service (in order to preserve compatibility with the previous EMC system)~~<br /><br />Metadata records created as specified in RF22. | :yellow_circle: |
 | RF26 | Perform bulk import of metadata records via the system CLI. | :green_circle: |
 | RF27 | Edit owned dataset metadata record | :green_circle: |
 | RF28 | Edit dataset metadata record interactively via the system UI | :green_circle: |
