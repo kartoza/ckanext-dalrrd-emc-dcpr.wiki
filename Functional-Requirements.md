@@ -66,7 +66,7 @@
 | RF54 | Create DCPR record<br /><br />Registered users shall be allowed to create new DCPR records. After creation, these records shall be submitted for moderation, at which point they become public. | :green_circle: |
 | RF55 | Create DCPR record with contents of Form E1 (see Annexure A). | :green_circle: |
 | RF56 | Create DCPR record with contents of Form E2 (see Annexure B). | :green_circle: |
-| ~~RF57~~| ~~Create DCPR record with contents of Form F (see Annexure C).~~ From D: error reporting form | :green_circle: |
+| RF57| ~~Create DCPR record with contents of Form F (see Annexure C).~~ From D: error reporting form | :green_circle: |
 | RF58 | Modify owned unsubmitted DCPR record | :green_circle: |
 | RF59 | Delete owned unsubmitted DCPR record | :green_circle: |
 | RF60 | Delete owned submitted DCPR record<br /><br />Once a DCPR record has been submitted for moderation it becomes immutable and cannot be deleted by any user role (except for the system administrator). | :green_circle: |
