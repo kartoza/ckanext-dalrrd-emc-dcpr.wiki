@@ -2,9 +2,9 @@
 
 - **Mostly implemented (:green_circle: + :yellow_circle: ): 80/84 = 95 %**
 
-  - Implemented fully (:green_circle:):  76/84 = 90 %
-  - Implemented partially (:yellow_circle:): 4/84 = 5 %
-  - Not implemented (:red_circle:): 4/84 = 5 %
+  - Implemented fully (:green_circle:):  81/84 = 96 %
+  - Implemented partially (:yellow_circle:): 1/84 = 1 %
+  - Not implemented (:red_circle:): 2/84 = 2 %
 
 ---
 
