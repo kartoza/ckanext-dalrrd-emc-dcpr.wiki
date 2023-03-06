@@ -11,7 +11,7 @@
 | Id | Description | Implementation status |
 | -- | ----------- | ---------- |
 | RG01 | The EMC/DCPR system shall be available to any user that has an Internet connection and a web browser. The system shall be implemented with standard web technologies, not requiring end users to pre-install any proprietary software on their respective devices. | :green_circle: |
-| RG02 | User interface design elements shall match official guidelines laid out by the GCIS, NSIF, DALRRD.| :yellow_circle: |
+| RG02 | User interface design elements shall match official guidelines laid out by the GCIS, NSIF, DALRRD.| :green_circle: |
 | RG03 | System shall implement a responsive User Interface (UI) that adapts to mobile platforms - target device form factors shall be: a) Entry level mobile phones and tablets; b) Consumer grade desktop computer workstations and laptops | :yellow_circle: |
 | RG04 | System shall follow established UI paradigms in order to present a familiar and logical interaction and UX. | :yellow_circle:  |
 | RG05 | Portal must implement basic SEO techniques, such that it is promoted by Web search engines. | :yellow_circle: |
